@@ -13,13 +13,11 @@
 
 <br/>
 
-> *"From the fewest principles, the widest world."*
+> *"Derive, don't accept."*
 
 **"세계는 무엇으로 이루어져 있을까?"**
 
-대중과학은 보통 신기함을 보여주는 데서 멈춥니다.  
-이 연구소는 한 걸음 더 들어갑니다 — 가장 근본적인 법칙에서 출발해 공식을 직접 유도하고,  
-실험으로 그게 틀릴 수 있는지 시험하고, 한 층씩 쌓아 올려 마침내 우주 전체까지 바닥부터 다시 설명합니다.
+대중과학이 신기함을 보여주는 데서 멈출 때, 이 연구소는 가장 근본적인 법칙에서 출발해 공식을 직접 유도하고 실험으로 틀릴 가능성을 시험합니다. 그리고 한 층씩 쌓아 올려 마침내 우주 전체를 바닥부터 다시 설명합니다.
 
 그래서 모든 글은 같은 흐름으로 끝납니다 —
 **원리**(왜 이렇게 작동하나) → **경계**(언제 무너지나) → **창발**(그 위에서 무엇이 새로 나타나나).
@@ -28,9 +26,9 @@
 
 ---
 
-## 🏛️ The Knowledge Tetrad
+## 🏛️ The IQ Knowledge Pentad
 
-아리스토텔레스는 지적 덕(intellectual virtue)을 다섯으로 나눴습니다 — Techne · Episteme · Phronesis, 그리고 **Nous**(제1원리의 직관)와 **Sophia**(이론적 지혜). 기존 Triad는 그중 실천에 닿는 셋이었습니다. 이 연구소는 네 번째 — *제1원리(Nous)에서 출발해 가장 깊은 실재를 이해하는* **Sophia**를 가져옵니다.
+IQ의 다섯 연구소는 네 가지 지식 렌즈와 그 앎이 깃드는 마음을 하나의 체계로 연결합니다. 이 연구소는 그중 **Sophia(이론적 지혜)**의 축을 맡습니다.
 
 <div align="center">
 
@@ -40,13 +38,13 @@
 | 🔧 | **Techne** — 만들어내는 기예지 | *어떻게 동작하는가?* | [**IQ Dev Lab**](https://github.com/iq-dev-lab) · "Beyond the docs" |
 | 🧭 | **Phronesis** — 상황 속에서 판단하는 실천지 | *그래서 무엇을 하는가?* | [**IQ Phronesis Lab**](https://github.com/iq-phronesis-lab) · "Distill, don't collect" |
 | 🌌 | **Sophia** — 제1원리에서 실재를 이해하는 이론적 지혜 | *무엇이 근본이며, 왜 이렇게 존재하는가?* | **IQ Physis Lab** · "Derive, don't accept" |
+| 🧠 | **Psyche** — 모든 앎이 깃드는 마음 그 자체 *(덕이 아니라, 덕의 자리)* | *아는 자는 무엇이며, 경험은 어떻게 생기는가?* | [**IQ Psyche Lab**](https://github.com/iq-psyche-lab) · "Explain it, don't explain it away" |
 
 </div>
 
-> 수학은 **증명**으로, 시스템은 **측정**으로, 실천지는 **반례**로 검증합니다.
-> 자연의 원리는 단 하나 — **실험에 살아남는가, 반증을 견디는가.**
+> 다섯 연구소는 같은 깊이의 탐구를 서로 다른 방식으로 검증합니다 — AI는 **증명**, Dev는 **코드와 측정**, Phronesis는 **반례**, Physis는 **실험**, Psyche는 **실험·현상학·계산 모델**을 사용합니다.
 >
-> Episteme(AI Lab)가 *명제가 왜 참인지*를 증명한다면, Sophia(Physis Lab)는 *세계가 무엇으로 이루어졌고 왜 이렇게 존재하는지*를 제1원리에서 재구성합니다. 증명이 아니라 **환원과 창발**이 무기이고, 검증대는 **실험**입니다.
+> **Sophia의 기준** — 제1원리에서 현상을 유도하고 실험·관측을 통한 반증 시도를 견디는가.
 
 ---
 
@@ -82,6 +80,8 @@ graph TD
     style CLS fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
     style L0 fill:#fff8e1,stroke:#ef6c00,stroke-width:2px
 ```
+
+> **완성의 기준** — "현상을 많이 모았나"가 아니라 **"제1원리에서 출발해 각 스케일의 경계와 창발을 거쳐 우주까지 다시 구성할 수 있나"**. 새 이론도 새 분야가 아니라 *기존 레이어의 경계를 시험하는 한 칸*으로 들어갑니다.
 
 ---
 
@@ -320,8 +320,13 @@ graph LR
 
 <br/>
 
-**The IQ Knowledge Tetrad**
-[📐 IQ AI Lab](https://github.com/iq-ai-lab) — *Episteme* &nbsp;·&nbsp; [🔧 IQ Dev Lab](https://github.com/iq-dev-lab) — *Techne* &nbsp;·&nbsp; [🧭 IQ Phronesis Lab](https://github.com/iq-phronesis-lab) — *Phronesis* &nbsp;·&nbsp; 🌌 **IQ Physis Lab** — *Sophia*
+**The IQ Knowledge Pentad**
+
+[📐 IQ AI Lab](https://github.com/iq-ai-lab) — *Episteme* &nbsp;·&nbsp; [🔧 IQ Dev Lab](https://github.com/iq-dev-lab) — *Techne* &nbsp;·&nbsp; [🧭 IQ Phronesis Lab](https://github.com/iq-phronesis-lab) — *Phronesis* &nbsp;·&nbsp; 🌌 **IQ Physis Lab** — *Sophia* &nbsp;·&nbsp; [🧠 IQ Psyche Lab](https://github.com/iq-psyche-lab) — *Psyche*
+
+<br/>
+
+[🌀 **IQ Spiral Galaxy**](https://github.com/iq-spiral-galaxy) — [🔴 Red · AI](https://github.com/iq-spiral-galaxy/spiral-buddy-red) &nbsp;·&nbsp; [🟢 Green · Phronesis](https://github.com/iq-spiral-galaxy/spiral-buddy-green) &nbsp;·&nbsp; [🔵 Blue · Dev](https://github.com/iq-spiral-galaxy/spiral-buddy-blue) &nbsp;·&nbsp; [⚫ Black · Physis](https://github.com/iq-spiral-galaxy/spiral-buddy-black) &nbsp;·&nbsp; [⚪ White · Psyche](https://github.com/iq-spiral-galaxy/spiral-buddy-white)
 
 <br/>
 
